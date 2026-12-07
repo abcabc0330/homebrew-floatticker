@@ -13,10 +13,8 @@ cask "floatticker" do
 
   # The build is ad-hoc signed but not notarized (no Developer ID). Without this,
   # Gatekeeper leaves the quarantined bundle hanging at dyld on first launch.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/FloatTicker.app"],
-                   sudo: false
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/FloatTicker.app"]
   end
 
   zap trash: [
