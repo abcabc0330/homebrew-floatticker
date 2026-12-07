@@ -7,8 +7,7 @@ cask "floatticker" do
   desc "Floating market ticker with live quotes in the menu bar"
   homepage "https://floatticker.com/"
 
-  # Universal build: one download for Apple Silicon and Intel.
-  depends_on macos: ">= :catalina"
+  # Minimum OS comes from the bundle's LSMinimumSystemVersion (10.15).
 
   app "FloatTicker.app"
 
