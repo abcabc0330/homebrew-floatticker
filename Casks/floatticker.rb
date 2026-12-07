@@ -1,6 +1,6 @@
 cask "floatticker" do
   version "0.1.0"
-  sha256 "d3b86d897b8d7577cb40964f25e9f96d426d790cd05a98004b671dc52d67da6c"
+  sha256 "494f6ce0f6788932b29178dbb97fafa6e8a3d3608f3b4544686d21ccdcd84a46"
 
   url "https://floatticker.com/downloads/FloatTicker_#{version}_universal.dmg"
   name "FloatTicker"
